@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Javan Ichingwa — Full-Stack Web Developer</title>
+  <desc id="desc">A midnight navy technology-inspired banner with electric blue, cyan, and violet accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080E1B"/>
+      <stop offset="0.58" stop-color="#101A2C"/>
+      <stop offset="1" stop-color="#17152C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F8CFF"/>
+      <stop offset="0.58" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(950 80) rotate(90) scale(245 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F8CFF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#4F8CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <path d="M0 257h1200" stroke="#94A3B8" stroke-opacity=".12"/>
+  <path d="M793 0v320M914 0v320M1035 0v320M1156 0v320" stroke="#94A3B8" stroke-opacity=".06"/>
+  <path d="M760 0h440M760 80h440M760 160h440M760 240h440M760 320h440" stroke="#94A3B8" stroke-opacity=".06"/>
+  <circle cx="1022" cy="92" r="4" fill="#22D3EE"/>
+  <circle cx="1129" cy="198" r="4" fill="#A78BFA"/>
+  <circle cx="873" cy="226" r="3" fill="#4F8CFF"/>
+  <rect x="76" y="66" width="4" height="160" rx="2" fill="url(#accent)"/>
+  <text x="112" y="143" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">Javan Ichingwa</text>
+  <text x="114" y="184" fill="#B9C7DA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="500" letter-spacing="2.4">FULL-STACK WEB DEVELOPER</text>
+  <text x="114" y="222" fill="#7F91AB" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" letter-spacing=".2">Engineering practical, accessible digital experiences</text>
+  <rect x="112" y="278" width="122" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
