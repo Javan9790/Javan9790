@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Javan Ichingwa 👋
 
-<!--
-**Javan9790/Javan9790** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front-end Developer** building responsive, interactive, and accessible web experiences.
 
-Here are some ideas to get you started:
+I'm currently focused on strengthening my JavaScript skills and creating practical applications that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+## 🚀 Featured Projects
+
+- [React Ecommerce App](https://github.com/Javan9790/React-Ecommerce-App) — A React-based shopping application with product browsing, authentication, cart management, and checkout functionality.
+- [GRAND7HOMES](https://github.com/Javan9790/GRAND7HOMES) — A JavaScript e-commerce web application.
+- [GRAND7HORIZON Clone](https://github.com/Javan9790/GRAND7HORIZON-clone) — A frontend clone built with JavaScript.
+- [HTML, CSS & JavaScript](https://github.com/Javan9790/html-css-javascript) — Practice projects exploring core web technologies.
+
+## 📊 GitHub Stats
+
+![Javan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Javan9790&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Javan9790&layout=compact&theme=transparent&hide_border=true)
+
+## 🤝 Connect
+
+- GitHub: [@Javan9790](https://github.com/Javan9790)
+- Portfolio: [github.com/Javan9790](https://github.com/Javan9790)
