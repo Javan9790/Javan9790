@@ -2,7 +2,7 @@
 
 # Javan Ichingwa
 
-### Front-End Developer
+### Full-Stack Web Developer
 
 <a href="https://github.com/Javan9790">
   <img src="https://img.shields.io/badge/GitHub-Javan9790-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -10,8 +10,8 @@
 
 <br>
 
-I build responsive, accessible, and interactive web experiences.<br>
-I’m focused on JavaScript, React, and turning practical ideas into polished applications.
+I build responsive, accessible, and scalable web applications.<br>
+My work spans front-end interfaces and back-end systems, with a focus on clean code and reliable user experiences.
 
 </div>
 
@@ -19,7 +19,7 @@ I’m focused on JavaScript, React, and turning practical ideas into polished ap
 
 ## About Me
 
-Front-end developer with experience building e-commerce interfaces, responsive layouts, and component-based React applications. I enjoy learning new technologies, improving my JavaScript skills, and creating products that are useful, intuitive, and visually consistent.
+Full-stack web developer with experience building responsive interfaces, component-based React applications, and server-side functionality. I turn practical ideas into secure, maintainable, and intuitive digital products, from database design and API development to polished web experiences.
 
 ---
 
@@ -60,7 +60,7 @@ Front-end developer with experience building e-commerce interfaces, responsive l
 
 <div align="center">
 
-**Open to learning opportunities, collaborations, and front-end projects.**
+**Open to learning opportunities, collaborations, and full-stack web development projects.**
 
 <a href="https://github.com/Javan9790">
   <img src="https://img.shields.io/badge/View_My_GitHub-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub" />
